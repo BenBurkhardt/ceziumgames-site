@@ -209,6 +209,11 @@ a:hover { text-decoration: underline; }
   color: #e8c76f;
 }
 
+.badge-beta {
+  background: rgba(232, 150, 111, 0.15);
+  color: #e8966f;
+}
+
 .badge-type {
   background: transparent;
   border: 1px solid var(--border);
@@ -230,6 +235,12 @@ a:hover { text-decoration: underline; }
   color: var(--accent);
   font-weight: 600;
 }
+.game-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+}
+
 .game-link:hover {
   text-decoration: underline;
 }
